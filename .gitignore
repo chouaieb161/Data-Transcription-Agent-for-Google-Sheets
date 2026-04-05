@@ -1,0 +1,61 @@
+# Secrets and local config (never commit)
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Test / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+coverage.xml
+*.cover
+.hypothesis/
+
+# Type checkers / linters
+.mypy_cache/
+.ruff_cache/
+.dmypy.json
+
+# Editors / OS
+.idea/
+*.swp
+*.swo
+Thumbs.db
+Desktop.ini
+
+# Optional: keep invoices and CVs out of the remote repo (uncomment if you want)
+# *.pdf
+
+# Optional: folder for keys you keep next to the project
+# secrets/

@@ -1,0 +1,10 @@
+# Python 3.10+
+langchain
+langchain-core
+langchain-openai
+langchain-google-genai
+pydantic
+gspread
+google-auth
+python-dotenv
+pypdf>=5.0
